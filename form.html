@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Formulir Data</title>
+</head>
+<body>
+    <h2>Formulir Data</h2>
+    <form action="proses.php" method="POST">
+        <p>
+            <label>Nama Lengkap:</label>
+            <input type="text" name="nama_lengkap">
+        </p>
+        <p>
+            <label>Alamat:</label>
+            <input type="text" name="alamat">
+        </p>
+        <p>
+            <label>Tanggal Lahir:</label>
+            <input type="date" name="tanggal_lahir">
+        </p>
+        <p>
+            <label>Jenis Kelamin:</label>
+            <input type="radio" name="jenis_kelamin" value="laki-laki"> Laki-laki
+            <input type="radio" name="jenis_kelamin" value="perempuan"> Perempuan
+        </p>
+
+        <button type="submit">Submit</button>
+    </form>   
+</body>
+</html>
